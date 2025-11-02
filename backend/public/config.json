@@ -1,0 +1,104 @@
+{
+  "site": {
+    "title": "Lista Renovación - Jardín del Colca",
+    "subtitle": "Más que promesas: hechos que devuelven la confianza",
+    "whatsapp": "51962017303",
+    "youtube": "https://www.youtube.com/replace_me",
+    "tiktok": "https://www.tiktok.com/@replace_me",
+    "pdf": "/assets/plan_trabajo.pdf"
+  },
+  "candidato": {
+    "nombre": "Juan de Dios Julián Maque Mamani",
+    "biografia": "Natural de Tuti, Caylloma. Técnico en operación de maquinaria pesada, seguridad minera y soldadura (SENATI). Vecino comprometido y trabajador. ENFASIS: El equipo directivo es indispensable para ejecutar este plan; la participación activa de cada vecino es fundamental.",
+    "foto": "/assets/photo-juan.jpg"
+  },
+  "vicepresidente": {
+    "nombre": "Modesto Rodolfo Ponce Atencia",
+    "biografia": "BIO editable aquí. Reemplazar con datos reales cuando estén disponibles. ENFASIS: El Vicepresidente tendrá un rol clave en la coordinación operativa y de representación en ausencia del presidente.",
+    "foto": "/assets/photo-vice.jpg"
+  },
+  "consejo": [
+    {
+      "cargo": "Secretario de Actas y Archivo",
+      "nombre": "Avimael Oruro Huamani"
+    },
+    {
+      "cargo": "Secretario de Economía",
+      "nombre": "Evelin Salas Quispe"
+    },
+    {
+      "cargo": "Secretario de Organización de vivienda",
+      "nombre": "Serapio Prudencio Ccapira"
+    },
+    {
+      "cargo": "Secretario de Organización de la Zona productiva",
+      "nombre": "Aquiles Honorato Taco Gonzales"
+    },
+    {
+      "cargo": "Secretario de Cultura y Deporte",
+      "nombre": "Juana Soto Choquehuanca"
+    },
+    {
+      "cargo": "Secretario de Bienestar social",
+      "nombre": "Trinidad María Huamaní Llacho"
+    },
+    {
+      "cargo": "Secretario de Prensa y Propaganda",
+      "nombre": "Juvenal Labra Olivera"
+    },
+    {
+      "cargo": "Secretario de Defensa",
+      "nombre": "Monica Cruz Quispe"
+    },
+    {
+      "cargo": "Vocal 1",
+      "nombre": "Hipolito Quico Cahui"
+    },
+    {
+      "cargo": "Vocal 2",
+      "nombre": "Edith Rosmery Oxa Huamani"
+    }
+  ],
+  "ejes_summary": [
+    {
+      "id": 1,
+      "titulo": "Servicios básicos y habilitación",
+      "meta": "Piletas operativas en Cuerpos 4 y 5 (12 meses)"
+    },
+    {
+      "id": 2,
+      "titulo": "Educación: I.E. Jardín del Colca",
+      "meta": "Aulas modulares habilitadas (3–6 meses)"
+    },
+    {
+      "id": 3,
+      "titulo": "Salud y auxilio rápido",
+      "meta": "Módulos operativos (6 meses)"
+    },
+    {
+      "id": 4,
+      "titulo": "Seguridad ciudadana",
+      "meta": "Centro de monitoreo básico en operación (12 meses)"
+    },
+    {
+      "id": 5,
+      "titulo": "Infraestructura vial y transporte",
+      "meta": "Acceso principal mejorado y piloto transporte (12–18 meses)"
+    },
+    {
+      "id": 6,
+      "titulo": "Gestión legal y territorial",
+      "meta": "Inclusión en instrumentos de planificación (24 meses)"
+    },
+    {
+      "id": 7,
+      "titulo": "Transparencia y participación",
+      "meta": "Informes regulares desde 1er trimestre"
+    },
+    {
+      "id": 8,
+      "titulo": "Cultura, deporte y dinamización",
+      "meta": "Calendario anual de eventos (12 meses)"
+    }
+  ]
+}
